@@ -1,0 +1,4 @@
+codigo-fonte/public/ocr/
+graphify-out/
+*.min.js
+*.wasm.js
